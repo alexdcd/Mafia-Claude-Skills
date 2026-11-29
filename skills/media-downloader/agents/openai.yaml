@@ -1,0 +1,4 @@
+interface:
+  display_name: "Descarga de medios"
+  short_description: "Descarga medios y transcribe vídeos"
+  default_prompt: "Descarga y verifica todos los archivos multimedia de esta publicación."

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "name": "MafiaIA Skill List",
-  "updatedAt": "2026-07-17T21:27:38.849Z",
+  "updatedAt": "2026-11-29T05:47:15.438Z",
   "hashAlgorithm": "sha256 over \"<relpath>\\0<sha256(file)>\\n\" lines, files sorted by relative path",
   "skills": [
     {
@@ -2564,6 +2564,26 @@
       "techs": [],
       "note": "Seed: curada a mano en Mafia-Claude-Skills (La Mafia IA).",
       "addedAt": "2026-07-17"
+    },
+    {
+      "id": "media-downloader",
+      "name": "media-downloader",
+      "description": "Descarga y verifica fotos, vídeos, reels, Shorts y carruseles de publicaciones de Instagram, X, LinkedIn, YouTube y otras webs. Úsala cuando el usuario dé una URL y pida descargar sus archivos o transcribir un vídeo.",
+      "source": {
+        "repo": "Mafia-Labs/mafia-labs-skills",
+        "path": "media-downloader",
+        "commit": "7cba59fddb9d080c8008059111a42fdce6e062db",
+        "sha256": "004a837b2dadad640460eeca1d63d60b27c2885893a5eee8e512ae96d025102e"
+      },
+      "techs": [
+        "python",
+        "ffmpeg",
+        "yt-dlp",
+        "gallery-dl",
+        "whisper"
+      ],
+      "note": "Descargas verificadas de redes sociales, subtítulos y transcripción local. Incluye conversión a MP4 para macOS y Windows.",
+      "addedAt": "2026-11-29"
     },
     {
       "id": "migrate-to-vinext",

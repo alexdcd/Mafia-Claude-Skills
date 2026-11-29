@@ -37,6 +37,7 @@ Ejemplos de lo que pueden hacer las skills:
 | [**Frontend Design**](./skills/frontend-design/) | Crea interfaces frontend distintivas y de grado de producción con alta calidad de diseño. (Skill de Anthropic) | 🎨 Diseño |
 | [**Frontier Plan OpenCode Executor**](./skills/frontier-plan-opencode-executor/) | Ejecuta planes de implementación de IA frontera de forma segura y estructurada. *(Skill externa sincronizada)* | 🤖 Agentes |
 | [**Agent Browser**](./skills/agent-browser/) | Automatización de navegador para interactuar con sitios web, extraer datos y testing. | 🌐 Web |
+| [**Media Downloader**](./skills/media-downloader/) | Descarga y verifica fotos, vídeos y carruseles de redes sociales. Guarda subtítulos y transcripciones y prepara MP4 para macOS y Windows. | 🎬 Multimedia |
 | [**Audio Transcriber**](./skills/audio-transcriber/) | Transforma grabaciones de audio en documentación Markdown con resúmenes. *(Source: community)* | 🎙️ Audio |
 | [**Decision Toolkit**](./skills/decision-toolkit/) | Herramientas de toma de decisiones, guías paso a paso y exploración de escenarios. | 🧠 Productividad |
 | [**Deep Research**](./skills/deep-research/) | Investigación profunda sobre cualquier tema con búsquedas web y análisis exhaustivo. | 🔍 Investigación |

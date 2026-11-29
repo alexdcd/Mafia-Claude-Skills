@@ -2,7 +2,7 @@
 
 Lista curada de Agent Skills con procedencia verificable: cada entrada fijada a commit + sha256 de su repo de origen. Generado desde [`list.json`](list.json) — no editar a mano.
 
-Total: **248 skills** · actualizada 2026-07-17
+Total: **249 skills** · actualizada 2026-11-29
 
 | Skill | Descripción | Tecnologías | Origen |
 | --- | --- | --- | --- |
@@ -137,6 +137,7 @@ Total: **248 skills** · actualizada 2026-07-17
 | [mafia-prompt-master](https://github.com/alexdcd/Mafia-Claude-Skills/tree/eb7b13f4ee45e8050b69fbd7c6e7d26a5ff5a37f/skills/prompt-master) | Generates optimized prompts for any AI tool. Use when writing, fixing, improving, or adapting a prompt for LLM, Cursor,  | — | alexdcd/Mafia-Claude-Skills |
 | [mafia-repo-first-defense](https://github.com/alexdcd/Mafia-Claude-Skills/tree/eb7b13f4ee45e8050b69fbd7c6e7d26a5ff5a37f/skills/repo-first-defense) | Auditoría defensiva para repositorios AI-native. Usar SIEMPRE que el usuario quiera revisar un repo antes de lanzar, mer | — | alexdcd/Mafia-Claude-Skills |
 | [mafia-vercel-react-best-practices](https://github.com/alexdcd/Mafia-Claude-Skills/tree/eb7b13f4ee45e8050b69fbd7c6e7d26a5ff5a37f/skills/vercel-react-best-practices) | React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, r | — | alexdcd/Mafia-Claude-Skills |
+| [media-downloader](https://github.com/Mafia-Labs/mafia-labs-skills/tree/7cba59fddb9d080c8008059111a42fdce6e062db/media-downloader) | Descarga y verifica fotos, vídeos, reels, Shorts y carruseles de publicaciones de Instagram, X, LinkedIn, YouTube y otra | python, ffmpeg, yt-dlp, gallery-dl, whisper | Mafia-Labs/mafia-labs-skills |
 | [migrate-to-vinext](https://github.com/midudev/autoskills/tree/0ec725320d2137253ab2e68e7ba8a072148e741a/packages/autoskills/skills-registry/migrate-to-vinext) | Migrates Next.js projects to vinext (Vite-based Next.js reimplementation). Load when asked to migrate, convert, or switc | cloudflare-vite | cloudflare/vinext |
 | [minimal-api-file-upload](https://github.com/midudev/autoskills/tree/0ec725320d2137253ab2e68e7ba8a072148e741a/packages/autoskills/skills-registry/minimal-api-file-upload) | File upload endpoints in ASP.NET minimal APIs (.NET 8+) | aspnet-minimal-api | dotnet/skills |
 | [native-data-fetching](https://github.com/midudev/autoskills/tree/0ec725320d2137253ab2e68e7ba8a072148e741a/packages/autoskills/skills-registry/native-data-fetching) | Use when implementing or debugging ANY network request, API call, or data fetching. Covers fetch API, React Query, SWR,  | expo | expo/skills |
